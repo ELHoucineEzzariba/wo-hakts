@@ -1,0 +1,84 @@
+{
+  "bestellungen.csv": {
+    "vorgaenge": 250,
+    "dauerMedian": 265.7333,
+    "varianten": 4,
+    "haeufigste": 219,
+    "schritte": {
+      "Bedarf melden": {
+        "anzahl": 250,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.55,
+        "anteil": 0.0
+      },
+      "Angebot einholen": {
+        "anzahl": 274,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 4.2,
+        "anteil": 0.009469
+      },
+      "Freigabe": {
+        "anzahl": 274,
+        "wartenMedian": 193.4917,
+        "arbeitMedian": 2.65,
+        "anteil": 0.960068
+      },
+      "Bestellen": {
+        "anzahl": 250,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.75,
+        "anteil": 0.0
+      },
+      "Rechnung prüfen": {
+        "anzahl": 259,
+        "wartenMedian": 0.65,
+        "arbeitMedian": 5.45,
+        "anteil": 0.030373
+      },
+      "Bezahlen": {
+        "anzahl": 250,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.4,
+        "anteil": 9e-05
+      }
+    }
+  },
+  "reklamationen.csv": {
+    "vorgaenge": 210,
+    "dauerMedian": 124.1,
+    "varianten": 8,
+    "haeufigste": 88,
+    "schritte": {
+      "Aufnehmen": {
+        "anzahl": 210,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.4833,
+        "anteil": 0.0
+      },
+      "Ware prüfen": {
+        "anzahl": 225,
+        "wartenMedian": 100.4167,
+        "arbeitMedian": 4.1333,
+        "anteil": 0.991022
+      },
+      "Entscheiden": {
+        "anzahl": 210,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.9083,
+        "anteil": 0.007939
+      },
+      "Gutschrift": {
+        "anzahl": 159,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.55,
+        "anteil": 0.000819
+      },
+      "Kunden fragen": {
+        "anzahl": 95,
+        "wartenMedian": 0.0,
+        "arbeitMedian": 0.65,
+        "anteil": 0.00022
+      }
+    }
+  }
+}
