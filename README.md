@@ -4,6 +4,10 @@ Zeigt aus einer Tabelle mit Zeitstempeln, wo Vorgänge in einem Ablauf liegen bl
 
 **Live:** [wo-hakts.pages.dev](https://wo-hakts.pages.dev)
 
+## Mein Teil
+
+Ich habe das Thema aus mehreren Vorschlägen ausgewählt und das Ergebnis geprüft. Entwurf und Code entstanden mit Claude, das steht auch im Verlauf.
+
 ## Starten
 
 ```bash
