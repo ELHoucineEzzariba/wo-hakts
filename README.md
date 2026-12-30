@@ -2,6 +2,8 @@
 
 Zeigt aus einer Tabelle mit Zeitstempeln, wo Vorgänge in einem Ablauf liegen bleiben. Jeder Vorgang ist eine Murmel, jeder Schritt eine Röhre. Danach lässt sich durchspielen, was eine Person mehr ändern würde. Alles läuft im Browser, es wird nichts hochgeladen.
 
+**Live:** [wo-hakts.pages.dev](https://wo-hakts.pages.dev)
+
 ## Starten
 
 ```bash
