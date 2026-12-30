@@ -231,7 +231,7 @@ function Erklaerung() {
           <pre tabIndex={0}><code>{"Vorgang;Schritt;Beginn;Ende;Bearbeitet von\nB-0001;Freigabe;07.09.2026 11:23;07.09.2026 13:10;Frau Lenz\nB-0001;Bestellen;07.09.2026 13:10;07.09.2026 13:52;Deniz"}</code></pre>
           <p>Eine CSV-Datei mit einer Zeile je Arbeitsschritt. Pflicht sind Vorgang, Schritt und ein Zeitpunkt. Die Datei bleibt in deinem Browser, es gibt keinen Server. Beide Beispiele sind erfunden und stammen aus einem Python-Skript.</p>
         </div>
-        <footer><p>Ein Projekt von El Houcine Ezzariba</p><a href="https://ezzariba.com">ezzariba.com</a></footer>
+        <footer><p>Ein Projekt von El Houcine Ezzariba</p><nav aria-label="Rechtliches"><a href="https://ezzariba.com">ezzariba.com</a><a href="https://ezzariba.com/impressum">Impressum</a><a href="https://ezzariba.com/datenschutz">Datenschutz</a></nav></footer>
       </div>
     </section>
   );

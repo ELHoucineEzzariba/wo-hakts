@@ -115,6 +115,7 @@ mark { background: none; color: var(--rost); font-weight: 600; }
 .zwei p { max-width: 52ch; }
 .zwei pre { font-size: 13px; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 footer a { color: inherit; font-weight: 600; text-underline-offset: 4px; }
 .ablage { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; background: var(--gelb); font-size: clamp(40px, 8vw, 120px); font-weight: 700; letter-spacing: -0.03em; line-height: 1; text-align: center; pointer-events: none; }
 
